@@ -7,13 +7,13 @@ files, call an LLM, or fetch remote assets.
 
 ## Get started
 
-From the repository root, with Python 3.11 or newer:
+From the repository root, with Node.js 22.13 or newer and npm:
 
 ```sh
-python3 -m venv .venv
-source .venv/bin/activate  # Windows PowerShell: .venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+npm ci
 ```
+
+The CLI runs directly as JavaScript; there is no build step.
 
 Create `input/<case>/` and add your material in any nested structure. Use
 letters, digits, hyphens, or underscores for the case name. For example:
@@ -39,7 +39,7 @@ output/quarterly-review/
   presentation.pdf
 ```
 
-1. **Check the inventory:** `python slidegen.py draft quarterly-review --inventory-only`.
+1. **Check the inventory:** `node slidegen.js draft quarterly-review --inventory-only`.
    It lists the discovered files, including unparsed files and brand references.
    For an unparsed file, inspect or extract it locally and write the slide-ready
    findings in the suggested sidecar, e.g.
@@ -47,14 +47,14 @@ output/quarterly-review/
    an approved local assistant to summarize the material into that sidecar.
    Include key figures, units, and context for review. The inventory marks an
    original with usable notes as `covered-by-notes`; the original is not parsed.
-2. **Draft:** `python slidegen.py draft quarterly-review`. This reads UTF-8
+2. **Draft:** `node slidegen.js draft quarterly-review`. This reads UTF-8
    `.md`, `.markdown`, and `.txt` in relative path order (including sidecars).
    Markdown headings become slide titles and prose is packed into slides in
    source order. This is a deterministic draft, not a summary or interpretation
    of the source. It doesn't parse Office files, PDFs, images, archives, or
    spreadsheets directly, and doesn't follow source symlinks.
 3. **Edit, then export:** Edit `output/quarterly-review/slides/*.md`, then run
-   `python slidegen.py export quarterly-review`. Export reads the numbered
+   `node slidegen.js export quarterly-review`. Export reads the numbered
    Markdown files, not the original source material, and never rewrites the
    Markdown. Run export again whenever a slide or the theme changes. Draft
    refuses to overwrite an existing `slides/` directory; incorporate additional
@@ -118,7 +118,7 @@ or JPEG. Use a matching pair of static TrueType faces if you need custom
 typography or glyphs outside the default fonts' coverage. Give the HTML and PDF
 recipients fonts you have the right to embed; PowerPoint uses the font family's
 name and requires it to be installed for exact typography. With the default
-design, PDF uses Bitstream Vera Sans and HTML/PowerPoint use Arial or a system
+design, PDF uses DejaVu Sans and HTML/PowerPoint use Arial or a system
 substitute, so glyph metrics can vary slightly.
 
 To reuse a design, copy the theme and its referenced assets into another case's
@@ -128,6 +128,5 @@ another case. Drafting and exporting one case never update a sibling case.
 ## Tests
 
 ```sh
-python -m pip install -r requirements-dev.txt
-python -m unittest discover -s tests
+npm test
 ```
