@@ -1,0 +1,252 @@
+2026-12-02 09:12:05.321 [debug] Initializing ConfigManager from environment variables
+2026-12-02 09:12:05.322 [debug] Loaded config from environment (sensitive data redacted):
+2026-12-02 09:12:05.322 [debug] {
+  "host": "wiki.corp.adobe.com",
+  "authMethod": "[REDACTED]",
+  "port": 1984,
+  "assetsOutputDir": "./assets",
+  "assets": {
+    "extractAssets": false,
+    "outputDir": "./wiki-mcp/assets",
+    "filenamePrefix": "asset-",
+    "createOutputDirs": true,
+    "useAbsolutePath": true,
+    "assetTypes": [
+      "image",
+      "pdf",
+      "document",
+      "attachment",
+      "plantuml"
+    ]
+  }
+}
+2026-12-02 09:12:05.322 [debug] ConfigManager initialized
+2026-12-02 09:12:05.475 [info] Initializing MCP Server...
+2026-12-02 09:12:05.475 [info] 📦 Build ID: build_1792746768160_erjbz14wc
+2026-12-02 09:12:05.476 [info] 📦 Version: 1.0.0-1792746768160
+2026-12-02 09:12:05.476 [info] 📦 Build Date: 2026-10-23T09:12:48.160Z
+2026-12-02 09:12:05.476 [info] 📦 Timestamp: 1792746768160
+2026-12-02 09:12:05.479 [debug] Creating authenticated Confluence client via AuthenticationManager
+2026-12-02 09:12:05.479 [debug] Normalized host: wiki.corp.adobe.com
+2026-12-02 09:12:05.479 [info] Using Personal Access Token authentication method
+2026-12-02 09:12:05.479 [info] Confluence client created successfully for host: wiki.corp.adobe.com
+2026-12-02 09:12:05.480 [info] Registered expert-wiki-editing-workflow prompt
+2026-12-02 09:12:05.480 [info] Registered expert-wiki-editor prompt
+2026-12-02 09:12:05.480 [info] Registered plantuml_diagram_creator prompt
+2026-12-02 09:12:05.480 [info] Registered prompts: expert_wiki_editing_workflow, expert_wiki_editor, plantuml_diagram_creator
+2026-12-02 09:12:05.480 [info] Prompt "expert_wiki_editing_workflow" registered: has description=true, has callback=true
+2026-12-02 09:12:05.480 [info] Prompt "expert_wiki_editor" registered: has description=true, has callback=true
+2026-12-02 09:12:05.480 [info] Prompt "plantuml_diagram_creator" registered: has description=true, has callback=true
+2026-12-02 09:12:05.480 [info] MCP Server initialized successfully
+2026-12-02 09:12:05.480 [info] Wiki MCP Server connected via stdio
+2026-12-02 09:12:05.481 [info] Wiki MCP Server started successfully with stdio transport
+2026-12-02 09:20:01.506 [debug] Initializing ConfigManager from environment variables
+2026-12-02 09:20:01.507 [debug] Loaded config from environment (sensitive data redacted):
+2026-12-02 09:20:01.507 [debug] {
+  "host": "wiki.corp.adobe.com",
+  "authMethod": "[REDACTED]",
+  "port": 1984,
+  "assetsOutputDir": "./assets",
+  "assets": {
+    "extractAssets": false,
+    "outputDir": "./wiki-mcp/assets",
+    "filenamePrefix": "asset-",
+    "createOutputDirs": true,
+    "useAbsolutePath": true,
+    "assetTypes": [
+      "image",
+      "pdf",
+      "document",
+      "attachment",
+      "plantuml"
+    ]
+  }
+}
+2026-12-02 09:20:01.507 [debug] ConfigManager initialized
+2026-12-02 09:20:01.796 [info] Initializing MCP Server...
+2026-12-02 09:20:01.797 [info] 📦 Build ID: build_1792746768160_erjbz14wc
+2026-12-02 09:20:01.804 [info] 📦 Version: 1.0.0-1792746768160
+2026-12-02 09:20:01.804 [info] 📦 Build Date: 2026-10-23T09:12:48.160Z
+2026-12-02 09:20:01.805 [info] 📦 Timestamp: 1792746768160
+2026-12-02 09:20:01.809 [debug] Creating authenticated Confluence client via AuthenticationManager
+2026-12-02 09:20:01.809 [debug] Normalized host: wiki.corp.adobe.com
+2026-12-02 09:20:01.809 [info] Using Personal Access Token authentication method
+2026-12-02 09:20:01.810 [info] Confluence client created successfully for host: wiki.corp.adobe.com
+2026-12-02 09:20:01.810 [info] Registered expert-wiki-editing-workflow prompt
+2026-12-02 09:20:01.811 [info] Registered expert-wiki-editor prompt
+2026-12-02 09:20:01.811 [info] Registered plantuml_diagram_creator prompt
+2026-12-02 09:20:01.811 [info] Registered prompts: expert_wiki_editing_workflow, expert_wiki_editor, plantuml_diagram_creator
+2026-12-02 09:20:01.811 [info] Prompt "expert_wiki_editing_workflow" registered: has description=true, has callback=true
+2026-12-02 09:20:01.811 [info] Prompt "expert_wiki_editor" registered: has description=true, has callback=true
+2026-12-02 09:20:01.812 [info] Prompt "plantuml_diagram_creator" registered: has description=true, has callback=true
+2026-12-02 09:20:01.812 [info] MCP Server initialized successfully
+2026-12-02 09:20:01.812 [info] Wiki MCP Server connected via stdio
+2026-12-02 09:20:01.812 [info] Wiki MCP Server started successfully with stdio transport
+2026-12-02 09:20:11.574 [debug] Initializing ConfigManager from environment variables
+2026-12-02 09:20:11.577 [debug] Loaded config from environment (sensitive data redacted):
+2026-12-02 09:20:11.577 [debug] {
+  "host": "wiki.corp.adobe.com",
+  "authMethod": "[REDACTED]",
+  "port": 1984,
+  "assetsOutputDir": "./assets",
+  "assets": {
+    "extractAssets": false,
+    "outputDir": "./wiki-mcp/assets",
+    "filenamePrefix": "asset-",
+    "createOutputDirs": true,
+    "useAbsolutePath": true,
+    "assetTypes": [
+      "image",
+      "pdf",
+      "document",
+      "attachment",
+      "plantuml"
+    ]
+  }
+}
+2026-12-02 09:20:11.578 [debug] ConfigManager initialized
+2026-12-02 09:20:11.791 [info] Initializing MCP Server...
+2026-12-02 09:20:11.791 [info] 📦 Build ID: build_1792746768160_erjbz14wc
+2026-12-02 09:20:11.792 [info] 📦 Version: 1.0.0-1792746768160
+2026-12-02 09:20:11.792 [info] 📦 Build Date: 2026-10-23T09:12:48.160Z
+2026-12-02 09:20:11.792 [info] 📦 Timestamp: 1792746768160
+2026-12-02 09:20:11.795 [debug] Creating authenticated Confluence client via AuthenticationManager
+2026-12-02 09:20:11.795 [debug] Normalized host: wiki.corp.adobe.com
+2026-12-02 09:20:11.795 [info] Using Personal Access Token authentication method
+2026-12-02 09:20:11.796 [info] Confluence client created successfully for host: wiki.corp.adobe.com
+2026-12-02 09:20:11.796 [info] Registered expert-wiki-editing-workflow prompt
+2026-12-02 09:20:11.796 [info] Registered expert-wiki-editor prompt
+2026-12-02 09:20:11.796 [info] Registered plantuml_diagram_creator prompt
+2026-12-02 09:20:11.796 [info] Registered prompts: expert_wiki_editing_workflow, expert_wiki_editor, plantuml_diagram_creator
+2026-12-02 09:20:11.796 [info] Prompt "expert_wiki_editing_workflow" registered: has description=true, has callback=true
+2026-12-02 09:20:11.796 [info] Prompt "expert_wiki_editor" registered: has description=true, has callback=true
+2026-12-02 09:20:11.796 [info] Prompt "plantuml_diagram_creator" registered: has description=true, has callback=true
+2026-12-02 09:20:11.796 [info] MCP Server initialized successfully
+2026-12-02 09:20:11.797 [info] Wiki MCP Server connected via stdio
+2026-12-02 09:20:11.797 [info] Wiki MCP Server started successfully with stdio transport
+2026-12-02 09:23:03.147 [debug] Initializing ConfigManager from environment variables
+2026-12-02 09:23:03.147 [debug] Loaded config from environment (sensitive data redacted):
+2026-12-02 09:23:03.148 [debug] {
+  "host": "wiki.corp.adobe.com",
+  "authMethod": "[REDACTED]",
+  "port": 1984,
+  "assetsOutputDir": "./assets",
+  "assets": {
+    "extractAssets": false,
+    "outputDir": "./wiki-mcp/assets",
+    "filenamePrefix": "asset-",
+    "createOutputDirs": true,
+    "useAbsolutePath": true,
+    "assetTypes": [
+      "image",
+      "pdf",
+      "document",
+      "attachment",
+      "plantuml"
+    ]
+  }
+}
+2026-12-02 09:23:03.148 [debug] ConfigManager initialized
+2026-12-02 09:23:03.292 [info] Initializing MCP Server...
+2026-12-02 09:23:03.292 [info] 📦 Build ID: build_1792746768160_erjbz14wc
+2026-12-02 09:23:03.292 [info] 📦 Version: 1.0.0-1792746768160
+2026-12-02 09:23:03.293 [info] 📦 Build Date: 2026-10-23T09:12:48.160Z
+2026-12-02 09:23:03.293 [info] 📦 Timestamp: 1792746768160
+2026-12-02 09:23:03.296 [debug] Creating authenticated Confluence client via AuthenticationManager
+2026-12-02 09:23:03.296 [debug] Normalized host: wiki.corp.adobe.com
+2026-12-02 09:23:03.296 [info] Using Personal Access Token authentication method
+2026-12-02 09:23:03.297 [info] Confluence client created successfully for host: wiki.corp.adobe.com
+2026-12-02 09:23:03.297 [info] Registered expert-wiki-editing-workflow prompt
+2026-12-02 09:23:03.297 [info] Registered expert-wiki-editor prompt
+2026-12-02 09:23:03.297 [info] Registered plantuml_diagram_creator prompt
+2026-12-02 09:23:03.297 [info] Registered prompts: expert_wiki_editing_workflow, expert_wiki_editor, plantuml_diagram_creator
+2026-12-02 09:23:03.297 [info] Prompt "expert_wiki_editing_workflow" registered: has description=true, has callback=true
+2026-12-02 09:23:03.297 [info] Prompt "expert_wiki_editor" registered: has description=true, has callback=true
+2026-12-02 09:23:03.297 [info] Prompt "plantuml_diagram_creator" registered: has description=true, has callback=true
+2026-12-02 09:23:03.297 [info] MCP Server initialized successfully
+2026-12-02 09:23:03.298 [info] Wiki MCP Server connected via stdio
+2026-12-02 09:23:03.298 [info] Wiki MCP Server started successfully with stdio transport
+2026-12-02 09:36:09.699 [debug] Initializing ConfigManager from environment variables
+2026-12-02 09:36:09.700 [debug] Loaded config from environment (sensitive data redacted):
+2026-12-02 09:36:09.700 [debug] {
+  "host": "wiki.corp.adobe.com",
+  "authMethod": "[REDACTED]",
+  "port": 1984,
+  "assetsOutputDir": "./assets",
+  "assets": {
+    "extractAssets": false,
+    "outputDir": "./wiki-mcp/assets",
+    "filenamePrefix": "asset-",
+    "createOutputDirs": true,
+    "useAbsolutePath": true,
+    "assetTypes": [
+      "image",
+      "pdf",
+      "document",
+      "attachment",
+      "plantuml"
+    ]
+  }
+}
+2026-12-02 09:36:09.700 [debug] ConfigManager initialized
+2026-12-02 09:36:09.991 [info] Initializing MCP Server...
+2026-12-02 09:36:09.992 [info] 📦 Build ID: build_1792746768160_erjbz14wc
+2026-12-02 09:36:09.992 [info] 📦 Version: 1.0.0-1792746768160
+2026-12-02 09:36:09.992 [info] 📦 Build Date: 2026-10-23T09:12:48.160Z
+2026-12-02 09:36:09.992 [info] 📦 Timestamp: 1792746768160
+2026-12-02 09:36:09.996 [debug] Creating authenticated Confluence client via AuthenticationManager
+2026-12-02 09:36:09.996 [debug] Normalized host: wiki.corp.adobe.com
+2026-12-02 09:36:09.996 [info] Using Personal Access Token authentication method
+2026-12-02 09:36:09.996 [info] Confluence client created successfully for host: wiki.corp.adobe.com
+2026-12-02 09:36:09.996 [info] Registered expert-wiki-editing-workflow prompt
+2026-12-02 09:36:09.997 [info] Registered expert-wiki-editor prompt
+2026-12-02 09:36:09.997 [info] Registered plantuml_diagram_creator prompt
+2026-12-02 09:36:09.997 [info] Registered prompts: expert_wiki_editing_workflow, expert_wiki_editor, plantuml_diagram_creator
+2026-12-02 09:36:09.997 [info] Prompt "expert_wiki_editing_workflow" registered: has description=true, has callback=true
+2026-12-02 09:36:09.997 [info] Prompt "expert_wiki_editor" registered: has description=true, has callback=true
+2026-12-02 09:36:09.997 [info] Prompt "plantuml_diagram_creator" registered: has description=true, has callback=true
+2026-12-02 09:36:09.997 [info] MCP Server initialized successfully
+2026-12-02 09:36:09.998 [info] Wiki MCP Server connected via stdio
+2026-12-02 09:36:09.998 [info] Wiki MCP Server started successfully with stdio transport
+2026-12-02 09:37:52.446 [debug] Initializing ConfigManager from environment variables
+2026-12-02 09:37:52.447 [debug] Loaded config from environment (sensitive data redacted):
+2026-12-02 09:37:52.447 [debug] {
+  "host": "wiki.corp.adobe.com",
+  "authMethod": "[REDACTED]",
+  "port": 1984,
+  "assetsOutputDir": "./assets",
+  "assets": {
+    "extractAssets": false,
+    "outputDir": "./wiki-mcp/assets",
+    "filenamePrefix": "asset-",
+    "createOutputDirs": true,
+    "useAbsolutePath": true,
+    "assetTypes": [
+      "image",
+      "pdf",
+      "document",
+      "attachment",
+      "plantuml"
+    ]
+  }
+}
+2026-12-02 09:37:52.447 [debug] ConfigManager initialized
+2026-12-02 09:37:52.593 [info] Initializing MCP Server...
+2026-12-02 09:37:52.593 [info] 📦 Build ID: build_1792746768160_erjbz14wc
+2026-12-02 09:37:52.593 [info] 📦 Version: 1.0.0-1792746768160
+2026-12-02 09:37:52.593 [info] 📦 Build Date: 2026-10-23T09:12:48.160Z
+2026-12-02 09:37:52.593 [info] 📦 Timestamp: 1792746768160
+2026-12-02 09:37:52.596 [debug] Creating authenticated Confluence client via AuthenticationManager
+2026-12-02 09:37:52.597 [debug] Normalized host: wiki.corp.adobe.com
+2026-12-02 09:37:52.597 [info] Using Personal Access Token authentication method
+2026-12-02 09:37:52.597 [info] Confluence client created successfully for host: wiki.corp.adobe.com
+2026-12-02 09:37:52.597 [info] Registered expert-wiki-editing-workflow prompt
+2026-12-02 09:37:52.597 [info] Registered expert-wiki-editor prompt
+2026-12-02 09:37:52.597 [info] Registered plantuml_diagram_creator prompt
+2026-12-02 09:37:52.597 [info] Registered prompts: expert_wiki_editing_workflow, expert_wiki_editor, plantuml_diagram_creator
+2026-12-02 09:37:52.597 [info] Prompt "expert_wiki_editing_workflow" registered: has description=true, has callback=true
+2026-12-02 09:37:52.597 [info] Prompt "expert_wiki_editor" registered: has description=true, has callback=true
+2026-12-02 09:37:52.598 [info] Prompt "plantuml_diagram_creator" registered: has description=true, has callback=true
+2026-12-02 09:37:52.598 [info] MCP Server initialized successfully
+2026-12-02 09:37:52.598 [info] Wiki MCP Server connected via stdio
+2026-12-02 09:37:52.598 [info] Wiki MCP Server started successfully with stdio transport

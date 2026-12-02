@@ -1,5 +1,6 @@
 /input/
 /output/
+/brand-references/local/
 /node_modules/
 /.venv/
 __pycache__/
