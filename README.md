@@ -90,10 +90,10 @@ clipping.
 ## Brand a case
 
 Without a theme, the case uses the built-in 16:9 design. To apply guidelines,
-keep the original documents and assets in `input/<case>/brand/`. Review the
-guidelines to choose colors, typography, spacing and the logo, then record
-those choices in `brand/theme.json`. The tool does not interpret guideline
-documents as design instructions or import PowerPoint masters.
+keep the original documents and assets in `input/<case>/brand/`. Record colors,
+spacing, and the logo in `brand/theme.json`. Typography can go in the separate
+YAML file below. The tool does not interpret guideline documents as design
+instructions or import PowerPoint masters.
 
 ```json
 {
@@ -114,16 +114,71 @@ documents as design instructions or import PowerPoint masters.
 
 Every override is optional. Colors are `#RRGGBB`; margin (32–96), title size
 (28–64), and body size (16–36) are in points. The optional logo is a local PNG
-or JPEG. Use a matching pair of static TrueType faces if you need custom
-typography or glyphs outside the default fonts' coverage. Give the HTML and PDF
-recipients fonts you have the right to embed; PowerPoint uses the font family's
-name and requires it to be installed for exact typography. With the default
-design, PDF uses DejaVu Sans and HTML/PowerPoint use Arial or a system
-substitute, so glyph metrics can vary slightly.
+or JPEG. The legacy `fonts` pair still accepts matching local `.ttf` faces.
 
-To reuse a design, copy the theme and its referenced assets into another case's
-`brand/` folder. Asset paths are relative to that folder and cannot reference
-another case. Drafting and exporting one case never update a sibling case.
+### Set title and body typography
+
+The repository's [`typography.yaml`](typography.yaml) is loaded automatically.
+It prefers Adobe Clean for both roles, bold for titles and regular for body
+copy, at 44 pt and 25 pt respectively. Both roles default to an Arial fallback.
+No Adobe font files are bundled.
+
+Add `input/<case>/brand/typography.yaml` to override a case independently:
+
+```yaml
+title:
+  family: DejaVu Serif
+  size: 48
+  fallback: Times New Roman
+body:
+  family: DejaVu Sans
+  size: 24
+  fallback: Arial
+```
+
+Each case section and field is optional. Case YAML wins over explicit
+`theme.json` sizes or fonts, which win over repository defaults. Fallbacks
+inherit from the repository YAML unless overridden for the corresponding role.
+Sizes are integer points: 28–64 for the H1 title, 16–36 for body copy, H2
+subheadings, and list items. Titles and H2s stay bold. Footers and page numbers
+use the body family at 12 pt.
+
+`DejaVu Sans`, `DejaVu Serif`, and `DejaVu Sans Mono` work by name and are
+embedded in HTML and PDF. For system families, HTML and PowerPoint request the
+named family. Wrapping and PDF use a bundled substitute: Arial → DejaVu Sans,
+Times New Roman → DejaVu Serif, Courier New → DejaVu Sans Mono. All six names
+are accepted as `fallback` choices. The metrics aren't identical to the system
+fonts.
+
+For Adobe Clean or another custom family, provide local `fonts.regular` and
+`fonts.bold` files, or use a family matching the pair in `theme.json`.
+
+```yaml
+title:
+  family: Adobe Clean
+  fonts:
+    regular: assets/AdobeClean-Regular.otf
+    bold: assets/AdobeClean-Bold.otf
+```
+
+Use the family name reported by both files. Explicit files take precedence
+over same-name theme or bundled fonts. Use static `.ttf` or `.otf` faces
+inside the case's `brand/` folder that you have permission to embed in HTML and
+PDF. The generator doesn't scan installed fonts, unpack font archives, or fetch
+fonts. A family unavailable by name triggers a warning and the configured role
+fallback. Missing or invalid explicit font files and malformed settings are
+errors. PowerPoint text remains editable and references the resolved family by
+name; PowerPoint can substitute if that font isn't installed on the viewer's
+machine.
+
+Rebuild with `node slidegen.js export <case>` after editing typography. Export
+doesn't rewrite your Markdown. If larger text causes a slide to overflow,
+shorten or split it and export again.
+
+To reuse a design, copy the theme, optional typography file, and referenced
+assets into another case's `brand/` folder. Asset paths are relative to that
+folder and cannot reference another case. Drafting and exporting one case never
+update a sibling case.
 
 ## Tests
 
